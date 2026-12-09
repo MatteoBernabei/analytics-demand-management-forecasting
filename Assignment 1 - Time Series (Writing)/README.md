@@ -33,7 +33,7 @@ Exploratory time series analysis and classical decomposition of the `writing` da
 
 From inside this folder:
 ```bash
-Rscript A1_G3_writing_Script.R
+Rscript assignment1_writing.R
 ```
 Running the script generates/overwrites `decomposition_writing.csv` in the same directory.
 

@@ -32,10 +32,10 @@ Seasonal ARIMA forecasting of monthly Italian cement demand across six macro-are
 ## How to Run
 
 Because `Cement.csv` is a course-provided dataset, it is **not** included in this repository (excluded via `.gitignore`). To run the script:
-1. Obtain the dataset from the course and save it as `Cement.csv` (semicolon-separated) inside this folder next to `Group3 - Assignment3.R`.
+1. Obtain the dataset from the course and save it as `Cement.csv` (semicolon-separated) inside this folder next to `assignment3_cement.R`.
 2. Run from inside this folder:
 ```bash
-Rscript "Group3 - Assignment3.R"
+Rscript assignment3_cement.R
 ```
 
 ## Links & Data Notes

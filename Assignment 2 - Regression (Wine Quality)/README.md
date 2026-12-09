@@ -35,7 +35,7 @@ Multiple linear regression modeling of sensory wine quality (0–10 scale) from 
 
 Ensure `winequality-red.csv` and `winequality-white.csv` are in the working directory, then run from inside this folder:
 ```bash
-Rscript Assignment2_Group3_Script.R
+Rscript assignment2_wine_quality.R
 ```
 
 ## Links & Data Notes

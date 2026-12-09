@@ -33,14 +33,14 @@ install.packages(c("fpp2", "GGally", "lmtest"))
 To run any assignment script, set your working directory to that assignment's subfolder (so relative `.csv` paths resolve) and run the `.R` file:
 ```bash
 cd "Assignment 1 - Time Series (Writing)"
-Rscript A1_G3_writing_Script.R
+Rscript assignment1_writing.R
 ```
 
 ## Data Notes
 
 - **`writing`**: built into the R package `fpp2`, so no external file is needed.
 - **Wine Quality**: P. Cortez, A. Cerdeira, F. Almeida, T. Matos, J. Reis (2009), *Modeling wine preferences by data mining from physicochemical properties*, Decision Support Systems. Source: [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/186/wine+quality).
-- **`Cement.csv`**: provided by the course and **not included** in this repository (listed in `.gitignore`). To run Assignment 3, obtain the dataset from the course and place it as `Cement.csv` next to `Group3 - Assignment3.R`.
+- **`Cement.csv`**: provided by the course and **not included** in this repository (listed in `.gitignore`). To run Assignment 3, obtain the dataset from the course and place it as `Cement.csv` next to `assignment3_cement.R`.
 
 ## License
 

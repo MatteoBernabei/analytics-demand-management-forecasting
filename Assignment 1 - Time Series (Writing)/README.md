@@ -27,7 +27,7 @@ Exploratory time series analysis and classical decomposition of the `writing` da
 ## My Role & Tools
 
 - **My role:** I wrote and executed the R script and built the presentation; the group collaborated on the analysis and interpretation of the results.
-- **Tools:** R `4.5.3`, `fpp2` (`2.5.1`). *(Note: `GGally`, `factoextra`, and `readxl` are loaded in the script header.)*
+- **Tools:** R `4.5.3`, `fpp2` (`2.5.1`). Also loaded by the script: `GGally`, `factoextra`, `readxl`.
 
 ## How to Run
 
@@ -39,7 +39,7 @@ Running the script generates/overwrites `decomposition_writing.csv` in the same 
 
 ## Links & Data Notes
 
-- **GitHub (code & output CSV):** this folder
+- **GitHub (code & output CSV):** [Assignment 1 — GitHub](https://github.com/MatteoBernabei/analytics-demand-management-forecasting/tree/main/Assignment%201%20-%20Time%20Series%20(Writing))
 - **Presentation (PDF, view-only on Google Drive):** [Presentation - Analytics Assignment 1 (Writing).pdf](https://drive.google.com/file/d/1FJT-yxg7BVPpy2CTaS1j5kmDZUMv9uEM/view?usp=drivesdk)
 - **Data:** `writing` is included directly in the `fpp2` R package.
 

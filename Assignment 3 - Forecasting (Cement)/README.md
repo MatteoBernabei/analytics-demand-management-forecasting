@@ -40,7 +40,7 @@ Rscript assignment3_cement.R
 
 ## Links & Data Notes
 
-- **GitHub (code only):** this folder
+- **GitHub (code only):** [Assignment 3 — GitHub](https://github.com/MatteoBernabei/analytics-demand-management-forecasting/tree/main/Assignment%203%20-%20Forecasting%20(Cement))
 - **Presentation (PDF, view-only on Google Drive):** [Presentation - Analytics Assignment 3 (Cement).pdf](https://drive.google.com/file/d/1UfbxFZPTlAuT1voKzFIWFMK0S49lohcu/view?usp=drivesdk)
 - **Data:** provided by the course; excluded from version control.
 

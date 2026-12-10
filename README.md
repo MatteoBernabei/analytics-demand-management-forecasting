@@ -14,7 +14,7 @@ Group 3: Matteo Bernabei, Mayra, Nadezhda, Leonardo.
 
 ## Contents
 
-This repository contains the **R scripts** and shareable datasets, organized into one folder per assignment.  
+This repository ([GitHub](https://github.com/MatteoBernabei/analytics-demand-management-forecasting)) contains the **R scripts** and shareable datasets, organized into one folder per assignment.  
 The final **presentations (PDF)** are not stored here; they are hosted on Google Drive (view-only): [Google Drive — Analytics Presentations](https://drive.google.com/drive/folders/1kR6ALkotLOqoKPL1QsnEwnKJx9kV_3Cj).
 
 ## Requirements & How to Run
@@ -23,11 +23,11 @@ Developed and tested with **R 4.5.3** (`aarch64-apple-darwin20`) and the followi
 - `fpp2` (`2.5.1`)
 - `GGally` (`2.4.0`)
 - `lmtest` (`0.9.40`)
-- *(Loaded in Assignment 1 header, not required by the core script: `factoextra` `2.0.0`, `readxl` `1.4.5`)*
+- `factoextra` (`2.0.0`) and `readxl` (`1.4.5`) (loaded by the Assignment 1 script)
 
 To install the required packages in R:
 ```r
-install.packages(c("fpp2", "GGally", "lmtest"))
+install.packages(c("fpp2", "GGally", "lmtest", "factoextra", "readxl"))
 ```
 
 To run any assignment script, set your working directory to that assignment's subfolder (so relative `.csv` paths resolve) and run the `.R` file:

@@ -40,7 +40,7 @@ Rscript assignment2_wine_quality.R
 
 ## Links & Data Notes
 
-- **GitHub (code, data & figures):** this folder
+- **GitHub (code, data & figures):** [Assignment 2 — GitHub](https://github.com/MatteoBernabei/analytics-demand-management-forecasting/tree/main/Assignment%202%20-%20Regression%20(Wine%20Quality))
 - **Presentation (PDF, view-only on Google Drive):** [Presentation - Analytics Assignment 2 (Wine Quality).pdf](https://drive.google.com/file/d/1iDYRO8NPTJgI_wafhN4p0QOCnA094lJL/view?usp=drivesdk)
 - **Data source:** P. Cortez, A. Cerdeira, F. Almeida, T. Matos, J. Reis (2009), *Modeling wine preferences by data mining from physicochemical properties*, Decision Support Systems — [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/186/wine+quality).
 
